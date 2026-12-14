@@ -18,6 +18,7 @@ My research interests include **Medical Image Analysis** (Surgical Vision, Visio
 
 <div class="news-scroll" markdown="1">
 
+- **[2026/12]** 🎉 Received funding from the Youth Science Fund Program (Category A) of the Anhui Provincial Natural Science Foundation, Thanks for all.
 - **[2026/12]** 🎉 I’m now a tenured associate professor. Thanks for all!
 - **[2026/11]** Our paper on multi-agent cooperative decision-making has been featured on the journal’s official social media channels, congratulations to Wen.
 - **[2026/09]** One paper accepted by Chinese Journal of Management Science, congratulations to Shuizhou.
