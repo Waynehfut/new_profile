@@ -8,8 +8,9 @@ permalink: /projects/
   <h2>Projects</h2>
   
   <h4 class="section-subtitle">PI</h4>
-  <ul>
-    <li>From Jan 2027 to Dec 2030, National Natural Science Foundation of China, Research on Minimally Invasive Surgery Behavior Understanding and Digital Intelligence Aided Decision with Large Small Model Collaboration</li>
+  <ul>    
+    <li>From Jan 2027 to Dec 2030, National Natural Science Foundation of China, Research on Minimally Invasive Surgery Behavior Understanding and Intelligence Decision Making with Large Small Model Collaboration</li>
+    <li>From Dec 2026 to Nov 2029, Department of Science and Technology of Anhui Province, Cross-Context Activity Understanding and Collaborative Decision-Making with Large and Small Model in Minimally Invasive Surgery, 2608085J066</li>
     <li>From Jan 2024 to Dec 2027, Ministry of Science and Technology of China, Clinical Research Hospital Intelligence Management Platform, 2024YFF1207001</li>
     <li>From Jan 2023 to Dec 2025, National Natural Science Foundation of China, Research on Data Driven Intelligent Quality Control Method for Minimally Invasive Surgery, <a href="https://www.drhaowang.com/nsfc25/">🌏Project Website</a></li>
     <li>From May 2022 to Apr 2024, Hefei University of Technology, Research on assistant decision-making method of minimally invasive surgery based on multimodal behavior information fusion, JZ2022HGQA0140</li>
